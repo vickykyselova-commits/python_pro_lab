@@ -1,9 +1,9 @@
 import colorama
 import inspect
-print("--- Атрибути та методи бібліотеки colorama ---")
+print("Атрибути та методи бібліотеки colorama")
 attributes = dir(colorama)
 print(attributes)
-print("\n--- Найважливіші компоненти та їх робота ---")
+print("\n Найважливіші компоненти та їх робота")
 print(f"init: {type(colorama.init)}")
 print(f"Fore: {type(colorama.Fore)}")
 print(f"Back: {type(colorama.Back)}")
